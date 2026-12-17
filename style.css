@@ -1,0 +1,126 @@
+/* 
+TYPE SCALE
+h1: 64px
+h2: 32px
+background color:#562829
+*/
+
+p{
+    color: purple;
+}
+
+p2{
+    color: aqua;
+}
+
+p3{
+    color: blueviolet;
+}
+
+p4{
+    color: chartreuse;
+}
+
+p5{
+    color: green;
+}
+
+p6{
+    color:darkgoldenrod
+}
+h1{
+    color: blue;
+}
+
+body{
+    font-size: 20px;
+}
+
+h2{
+    font-size: 30px;
+}
+
+h2{
+    color: teal;
+}
+
+.protein{
+    background-color: blue;
+}
+
+p{
+    font-style: italic;
+}
+
+p2{
+    font-style: italic;
+
+}
+
+p3{
+    font-style: italic;
+}
+
+p6{
+    font-style: italic;
+}
+
+ul{
+    list-style: square;
+}
+
+.Proteins{
+    background-color: brown;
+    padding: 5px 10px;
+    border-radius: 6px;
+    margin: 20px;
+}
+
+.Carbohydrates{
+    background-color: blue;
+    padding: 5px 10px;
+    border-radius: 6px;
+    margin: 20px;
+    
+}
+
+.Fats{
+    background-color: blue;
+    padding: 5px 10px;
+    border-radius: 6px;
+    margin: 20px;
+
+}
+
+.Vitamins{
+    background-color: aquamarine;
+    padding: 5px 10px;
+    border-radius: 6px;
+    margin: 20px;
+}
+
+.Mineral{
+    background-color: purple;
+    padding: 5px 10px;
+    border-radius: 6px;
+    margin: 20px;
+} 
+
+.Roughage{
+    background-color: crimson;
+    padding: 5px 10px;
+    border-radius: 6px;
+    margin: 20px;
+}
+
+.Water{
+    background-color: darkmagenta ;
+    padding: 5px 10px;
+    border-radius: 6px;
+    
+    
+}
+
+.list a {
+    text-decoration: none;
+}
